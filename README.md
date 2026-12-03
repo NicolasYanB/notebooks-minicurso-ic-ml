@@ -26,11 +26,36 @@ Conteúdo:
 
 3. Para guardar suas respostas, use **Arquivo → Salvar uma cópia no Drive**.
 
-## 🗓️ Próximos dias
+## 📅 Dia 2 — Classificação e Regressão
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/16KBopuMkDOJI-ytESKG9khvVqV_KyszE?usp=sharing)
+
+**Notebook:** [`Dia2_Classificacao_Regressao.ipynb`](Dia2_Classificacao_Regressao.ipynb)
+
+Conteúdo:
+
+- **Aprendizado supervisionado:** treino, validação e teste, validação cruzada, viés e variância, overfitting e métricas
+- **Regressão — quanto vale este imóvel?:** regressão linear "na unha", baseline, pipelines e comparação de modelos (Ridge, kNN, SVR, árvore, Random Forest, Gradient Boosting)
+- **Ajuste de hiperparâmetros** com `RandomizedSearchCV`
+- **Classificação — quem vai cancelar? (operadora "ConectaMais"):** regressão logística, vazamento de dados, matriz de confusão, curva ROC e comparação de classificadores
+- **Desafio final:** da probabilidade de churn à decisão de negócio
+
+### ▶️ Como usar no Colab
+
+1. Clique no botão **Abrir no Colab** acima.
+2. O notebook usa os arquivos `imoveis.csv` e `clientes.csv`. Para baixá-los direto no Colab, rode esta célula antes dos exercícios:
+
+   ```python
+   !wget -q https://raw.githubusercontent.com/NicolasYanB/notebooks-minicurso-ic-ml/main/imoveis.csv
+   !wget -q https://raw.githubusercontent.com/NicolasYanB/notebooks-minicurso-ic-ml/main/clientes.csv
+   ```
+
+3. Para guardar suas respostas, use **Arquivo → Salvar uma cópia no Drive**.
+
+## 🗓️ Próximo dia
 
 | Dia | Tema | Notebook |
 |-----|------|----------|
-| 2 | Classificação e Regressão | [`Dia2_Classificacao_Regressao.ipynb`](Dia2_Classificacao_Regressao.ipynb) |
 | 3 | Clustering e Séries Temporais | [`Dia3_Clustering_Series_Temporais.ipynb`](Dia3_Clustering_Series_Temporais.ipynb) |
 
 ## 📂 Dados
